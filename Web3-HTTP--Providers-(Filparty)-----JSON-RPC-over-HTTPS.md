@@ -8,7 +8,5 @@ Filparty has built endpoints for differents Ethereum networks.  It is freee!!! ð
 Choose a Network
 
 Use one of these endpoints as your Ethereum client provider:
-* Mainnet : **https://api.filparty.com:9072**
-* Rinkeby : **https://api.filparty.com:9070**
 * Filparty: **https://api.filparty.com:9071**
 
