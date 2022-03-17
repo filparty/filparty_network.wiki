@@ -8,5 +8,5 @@ Filparty has built endpoints for differents Ethereum networks.  It is freee!!! ð
 Choose a Network
 
 Use one of these endpoints as your Ethereum client provider:
-* Filparty: **https://api.filparty.com:9071**
+* Filparty: **https://provider.filparty.com**
 
