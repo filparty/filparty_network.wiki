@@ -1,6 +1,6 @@
 {{Short description|The flagship blockchain for sustainable projects of groundbreaking impact.}}
 <!-- Please do not remove or change this AfD message until the discussion has been closed. -->
-{{Article for deletion/dated|page=Filparty|timestamp=20220507110526|year=2022|month=May|day=7|substed=yes|help=off}}
+
 <!-- Once discussion is closed, please place on talk page: {{Old AfD multi|page=Filparty|date=7 May 2022|result='''keep'''}} -->
 <!-- End of AfD message, feel free to edit beyond this point -->
 {{Infobox cryptocurrency
